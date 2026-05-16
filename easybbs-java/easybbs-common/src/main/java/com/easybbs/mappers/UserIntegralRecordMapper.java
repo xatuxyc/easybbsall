@@ -1,0 +1,20 @@
+package com.easybbs.mappers;
+
+import org.apache.ibatis.annotations.Param;
+
+
+public interface UserIntegralRecordMapper<T,P> extends BaseMapper<T,P> {
+
+	
+	 Integer updateByRecordId(@Param("bean") T t,@Param("recordId") Integer recordId);
+
+
+	
+	 Integer deleteByRecordId(@Param("recordId") Integer recordId);
+
+
+	
+	 T selectByRecordId(@Param("recordId") Integer recordId);
+
+
+}
